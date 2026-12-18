@@ -37,6 +37,7 @@
 - Range Auto-Destroy
 - Range Waypoint Unlock
 - kill aura
+- mob vacuum
 
 **Visual:**
 - esp
