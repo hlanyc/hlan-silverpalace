@@ -42,6 +42,8 @@
 - esp
 - fov
 - Unlock All Skins & Characters
+- free cam
+- peeking
 
 
 **Teleport:**
