@@ -21,6 +21,9 @@
 - skill no cd
 - ultimate no cd
 - infinite stamina
+- super armor
+- noclip
+- Infinite Horse Stamina
 
 
 **World:**
@@ -29,15 +32,23 @@
 - global speed
 - auto pickup
 - auto open cheats
+- Range Auto-Interact
+- Range Auto-Puzzle
+- Range Auto-Destroy
+- kill aura
+- 
 
 **Visual:**
 - esp
 - fov
+- Unlock All Skins & Characters
 
 
 **Teleport:**
 - Custom Teleport
 - teleport targets
+- chest teleport
+- waypoint teleport
 
 
 **Settings:**
