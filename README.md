@@ -35,8 +35,8 @@
 - Range Auto-Interact
 - Range Auto-Puzzle
 - Range Auto-Destroy
+- Range Waypoint Unlock
 - kill aura
-- 
 
 **Visual:**
 - esp
